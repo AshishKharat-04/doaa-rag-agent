@@ -1,0 +1,23 @@
+torch==2.14.0
+transformers==5.22.1
+accelerate==1.15.0
+huggingface_hub==1.31.0
+sentence-transformers
+faiss-cpu
+requests
+beautifulsoup4
+pypdf
+langchain==1.5.0
+langchain-community
+langchain-huggingface
+langgraph
+grandalf
+fastmcp==4.1.8
+mcp
+langchain-mcp-adapters
+pywin32; sys_platform == "win32"
+crewai==1.15.41
+crewai-tools
+litellm
+flask
+nest_asyncio
